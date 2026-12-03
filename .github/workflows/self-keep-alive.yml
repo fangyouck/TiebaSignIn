@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           persist-credentials: true
           fetch-depth: 0
@@ -20,7 +20,7 @@ jobs:
         env:
           KEEPALIVE_FILE: ".github/KEEP_ALIVE.md"
           META_FILE: ".github/KEEP_ALIVE_TIMESTAMP"
-          MIN_DAYS: "30"
+          MIN_DAYS: "20"
         run: |
           set -euo pipefail
 
